@@ -1,0 +1,11 @@
+.todoItem{
+  margin: 10px;
+  border:1px solid rgb(137, 129, 129);
+  padding-left: 0;
+  padding-top: 10px;
+  border-radius: 10px;
+  padding-bottom: 0;
+  padding-right: 0;
+
+}
+
